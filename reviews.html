@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>후기 | 서초시그니처파티룸</title>
+  <!-- 후기 기능 보류 중: 메뉴에서 숨김. 다시 열 때 아래 줄 삭제 -->
+  <meta name="robots" content="noindex">
+  <meta name="description" content="서초시그니처파티룸을 실제로 이용한 고객의 후기입니다. 관리자가 확인한 후기만 올립니다.">
+  <meta name="theme-color" content="#111111">
+
+  <!-- ===== 배포 후 입력 ===== -->
+  <!-- 배포 후 주소를 넣고 주석 해제: <link rel="canonical" href="[배포 후 입력]/reviews.html"> -->
+  <!-- 배포 후 주소를 넣고 주석 해제: <meta property="og:url" content="[배포 후 입력]/reviews.html"> -->
+  <!-- ===== 배포 후 입력 끝 ===== -->
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="서초시그니처파티룸">
+  <meta property="og:title" content="후기 | 서초시그니처파티룸">
+  <meta property="og:description" content="실제 이용 고객의 후기 중 관리자가 확인한 후기만 올립니다.">
+  <meta property="og:image" content="images/2floor-1.jpg">
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-sub">
+  <a class="skip" href="#main">본문 바로가기</a>
+
+  <header class="nav is-scrolled" id="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="서초시그니처파티룸 첫 페이지로">
+        <img class="brand__logo" src="images/logo.png" alt="서초시그니처파티룸 로고" width="120" height="120"
+             onerror="this.parentNode.classList.add('no-logo')">
+        <span class="brand__text">서초시그니처파티룸</span>
+      </a>
+      <nav class="nav__links" id="nav-menu" aria-label="주요 메뉴">
+        <a href="index.html#spaces">공간 안내</a>
+        <a href="index.html#prices">요금</a>
+        <a href="reserve.html">예약하기</a>
+        <a href="reviews.html" aria-current="page">후기</a>
+        <a href="location.html">오시는 길</a>
+        <a href="voice.html">고객의 소리</a>
+        <a href="index.html#faq">자주 묻는 질문</a>
+        <div class="nav__extra">
+          <a class="nav__extra-btn nav__extra-btn--main" href="https://pf.kakao.com/_xiGLxkn/chat" target="_blank" rel="noopener">카카오톡 문의</a>
+          <a class="nav__extra-btn" href="tel:15772123">전화 1577-2123</a>
+        </div>
+      </nav>
+      <a class="btn btn-primary btn-slide btn--sm" href="https://pf.kakao.com/_xiGLxkn/chat" target="_blank" rel="noopener"><span class="btn-slide__label">카카오톡 문의</span></a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="메뉴 열기"><span class="nav__bars" aria-hidden="true"></span></button>
+    </div>
+  </header>
+
+  <main id="main" class="sub">
+    <div class="container">
+      <div class="sub__head">
+        <p class="eyebrow">후기</p>
+        <h1 class="h2">이용하신 고객님의 이야기</h1>
+        <p class="lead">실제로 이용하신 고객님이 보내 주신 후기 중, 관리자가 확인한 후기만 올립니다. 고객님 이름은 일부를 가려서 보여 드립니다.</p>
+      </div>
+
+      <div class="dgal__tabs rv-tabs" id="reviews-tabs" role="group" aria-label="공간별 후기 보기" hidden></div>
+      <!-- 후기 내용은 reviews.js 에서 관리 (관리자가 확인한 후기만) -->
+      <div class="rv-list" id="reviews-list" aria-live="polite">
+        <noscript><div class="rv-empty"><p class="rv-empty__title">고객 후기를 준비 중입니다</p></div></noscript>
+      </div>
+
+      <section class="sub__box rv-send" aria-labelledby="rv-send-title">
+        <h2 class="sub__box-title" id="rv-send-title">이용 후기를 들려주세요</h2>
+        <p>이용하신 공간과 느낀 점을 카카오톡 채널로 보내 주세요. 홈페이지에 올려도 괜찮은지 여쭤본 뒤, 동의해 주신 후기만 올립니다. 사진은 얼굴이 보이지 않는 사진으로 보내 주세요.</p>
+        <p class="sub__actions">
+          <a class="btn btn-outline" href="https://pf.kakao.com/_xiGLxkn/chat" target="_blank" rel="noopener">카카오톡으로 후기 보내기</a>
+          <a class="btn btn-text" href="voice.html">불편했던 점은 고객의 소리로</a>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer footer--slim">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img class="footer__logo" src="images/logo.png" alt="서초시그니처파티룸 로고" width="120" height="120" loading="lazy"
+               onerror="this.style.display='none'">
+          <div>
+            <p class="footer__name">서초시그니처파티룸</p>
+            <p class="footer__info">2층 스위트 · 4층 컨벤션 · 6층 루프탑<br>예약 문의 카카오톡 채널 · 고객센터 <a href="tel:15772123">1577-2123</a></p>
+          </div>
+        </div>
+        <div class="footer__social">
+          <a href="https://pf.kakao.com/_xiGLxkn/chat" target="_blank" rel="noopener" aria-label="카카오톡 채널 예약 문의 (새 창)">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4C7 4 3 7.1 3 11c0 2.4 1.6 4.6 4 5.8L6.2 20l3.9-2.6c.6.1 1.2.1 1.9.1 5 0 9-3.1 9-7s-4-6.5-9-6.5z"/></svg>
+            카카오톡 문의
+          </a>
+        </div>
+      </div>
+      <!-- 사업자 정보: 모든 페이지 공통 (내용을 바꾸면 모든 html 파일의 이 부분을 똑같이 바꿉니다) -->
+      <div class="footer__biz">
+        <dl class="footer__biz-list">
+          <div><dt>상호</dt><dd>서초시그니처파티룸</dd></div>
+          <div><dt>대표자</dt><dd>오경옥</dd></div>
+          <div><dt>사업자등록번호</dt><dd>294-46-01320</dd></div>
+          <div><dt>통신판매업 신고번호</dt><dd>2026-서울서초-3142</dd></div>
+          <div><dt>사업장 주소</dt><dd>서울특별시 서초구 마방로 48, 2층 (양재동, 통인빌딩)</dd></div>
+          <div><dt>대표 전화</dt><dd><a href="tel:15772123">1577-2123</a></dd></div>
+        </dl>
+        <nav class="footer__policy" aria-label="정책 및 안내">
+          <a href="privacy.html"><b>개인정보처리방침</b></a>
+          <a href="refund.html">취소·환불 규정</a>
+          <a href="voice.html">고객의 소리</a>
+          <a href="location.html">오시는 길</a>
+          <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=2944601320" target="_blank" rel="noopener">사업자정보 확인<span class="sr-only"> (공정거래위원회, 새 창)</span></a>
+        </nav>
+      </div>
+      <p class="footer__copy">© <span id="year">2026</span> 서초시그니처파티룸</p>
+    </div>
+  </footer>
+
+  <script src="reviews.js" defer></script>
+  <script src="reviews-page.js" defer></script>
+  <script src="common.js" defer></script>
+</body>
+</html>
