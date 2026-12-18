@@ -1,42 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 배포 후 입력: [배포 후 입력]을 공개 주소로 바꿉니다 -->
+<!-- 홈페이지 주소: https://signatureparty1577.netlify.app (고객의 소리 voice.html은 검색 제외 페이지라 넣지 않음) -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>[배포 후 입력]/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://signatureparty1577.netlify.app/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>[배포 후 입력]/space-suite.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://signatureparty1577.netlify.app/space-suite.html</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>[배포 후 입력]/space-convention.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://signatureparty1577.netlify.app/space-convention.html</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>[배포 후 입력]/space-rooftop.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://signatureparty1577.netlify.app/space-rooftop.html</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>[배포 후 입력]/reserve.html</loc>
+    <loc>https://signatureparty1577.netlify.app/reserve.html</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   <!-- 후기 페이지 보류 중 (다시 열 때 주석 해제)
   <url>
-    <loc>[배포 후 입력]/reviews.html</loc>
+    <loc>https://signatureparty1577.netlify.app/reviews.html</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   -->
   <url>
-    <loc>[배포 후 입력]/location.html</loc>
+    <loc>https://signatureparty1577.netlify.app/location.html</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>[배포 후 입력]/privacy.html</loc>
+    <loc>https://signatureparty1577.netlify.app/privacy.html</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>[배포 후 입력]/refund.html</loc>
+    <loc>https://signatureparty1577.netlify.app/refund.html</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
 </urlset>
